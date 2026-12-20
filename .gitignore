@@ -1,3 +1,17 @@
+# Keil MDK-ARM build outputs
+**/OBJ/
+**/Listings/
+*.crf
+*.axf
+*.lst
+*.dep
+*.lnp
+*.uvguix.*
+JLinkLog.txt
+**/.vscode/
+__pycache__/
+*.pyc
+
 # Prerequisites
 *.d
 
@@ -17,7 +31,8 @@
 *.pch
 
 # Libraries
-*.lib
+# ARM CMSIS/algorithm libraries (*.lib) are required by the Keil projects and are tracked.
+# *.lib
 *.a
 *.la
 *.lo
@@ -35,6 +50,7 @@
 *.i*86
 *.x86_64
 *.hex
+*.bin
 
 # Debug files
 *.dSYM/
